@@ -1,0 +1,11 @@
+[Aventura Matemática] es un videojuego educativo diseñado para enseñar Matemáticas básicas a estudiantes de primaria a través de una experiencia inmersiva y emocionante.  
+
+La historia se desarrolla en el Reino de los Números, un mundo lleno de misterios y desafíos. El protagonista es Lía, una niña curiosa y valiente que debe salvar su mundo resolviendo problemas matemáticos.  
+
+El jugador podrá explorar escenarios, resolver acertijos y superar enemigos con operaciones básicas. Para avanzar deberá resolver problemas de suma y resta, y los desafíos incluirán acertijos matemáticos, secuencias numéricas y pruebas de lógica.  
+
+Los estudiantes avanzarán mediante un sistema de niveles. Cada nivel representa un concepto educativo (suma, resta, multiplicación, división). Los jugadores recibirán retroalimentación inmediata para mejorar sus resultados.  
+
+Los estudiantes aprenderán operaciones matemáticas básicas mediante desafíos interactivos. Se reforzará la lógica a través de minijuegos y las evaluaciones se realizarán mediante cuestionarios dentro del juego.  
+
+El juego se desarrollará en Unity y tendrá soporte para PC y dispositivos móviles. Además, incluirá animaciones 2D, guardado de progreso y un panel para profesores.
